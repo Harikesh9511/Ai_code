@@ -6,8 +6,9 @@ const aiRoutes = require('./src/routes/ai.routes')
 
 const app = express();
 
-
 const PORT = process.env.PORT || 3001
+
+app.use(express.json());
 
 app.get('/', (req,res) => {
     res.send("index api")
