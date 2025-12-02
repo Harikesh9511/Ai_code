@@ -1,10 +1,12 @@
 const express = require('express');
 require('dotenv').config()
+const cors = require('cors');
 
 
 const aiRoutes = require('./src/routes/ai.routes')
 
 const app = express();
+app.use(cors())
 
 const PORT = process.env.PORT || 3001
 
